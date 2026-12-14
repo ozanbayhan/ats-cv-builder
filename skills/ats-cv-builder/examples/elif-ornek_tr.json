@@ -1,0 +1,40 @@
+{
+  "lang": "tr",
+  "file_name": "Elif_Ornek_CV_TR",
+  "doc_title": "Elif Örnek – Özgeçmiş",
+  "name": "Elif Örnek",
+  "headline": "Muhasebe ve Finans Uzmanı | Cari Hesap Yönetimi, Tahsilat, Raporlama",
+  "contact": ["İstanbul (Kadıköy)", "+90 500 000 00 00", "elif.ornek@example.com", "linkedin.com/in/elif-ornek"],
+  "personal": "Doğum yılı: 1995 · Sürücü belgesi: B",
+  "sections": [
+    {"title": "Özet", "type": "text",
+     "text": "Muhasebe ve finans alanında 6 yıllık deneyime sahibim. Ayda yaklaşık 700 faturanın kesimini, 900 cari hesabın vade takibini ve bankaya gelen tahsilatların doğru carilere işlenmesini yönetiyorum. Geciken alacakları azaltmak için vade takip listeleri ve haftalık tahsilat raporu kurdum. Luca, Netsis ve ileri düzey Excel kullanıyorum."},
+    {"title": "Temel Yetkinlikler", "type": "inline",
+     "items": ["Cari Hesap Yönetimi", "Tahsilat ve Alacak Takibi", "Fatura ve e-Fatura", "Banka Mutabakatı", "Ödeme Planlaması", "Finansal Raporlama"],
+     "after": ["**Araçlar:** Luca, Netsis, Zirve, İleri Düzey Excel, Google Sheets"]},
+    {"title": "İş Deneyimi", "type": "entries", "items": [
+      {"title": "Muhasebe ve Finans Uzmanı", "org": "Örnek Lojistik A.Ş., İstanbul", "date": "Mart 2022 – Halen",
+       "bullets": [
+         "Ayda yaklaşık 700 satış faturasının kesimi ve e-Fatura süreçleri",
+         "Bankaya gelen tahsilatların ilgili carilere işlenmesi; yaklaşık 900 cari hesabın vade kontrolü",
+         "Vadesi geçen cariler için arama listeleri ve haftalık tahsilat raporu hazırladım; geciken alacak bakiyesi bir yılda yaklaşık %30 azaldı",
+         "Ödeme tablolarının hazırlanması ve tedarikçi ödemelerinin planlanması"]},
+      {"title": "Muhasebe Uzman Yardımcısı", "org": "Kuzey Gıda San. ve Tic. Ltd. Şti., İstanbul", "date": "Haziran 2019 – Şubat 2022",
+       "bullets": [
+         "Alış ve satış faturalarının kaydı, banka ve kasa hareketlerinin işlenmesi",
+         "Aylık banka mutabakatları ve cari hesap mutabakatları",
+         "KDV beyannamesi öncesi kontrol listelerinin hazırlanması"]}
+    ]},
+    {"title": "Eğitim", "type": "entries", "items": [
+      {"title": "Lisans, İşletme", "org": "Anadolu Örnek Üniversitesi, İktisadi ve İdari Bilimler Fakültesi", "date": "2014 – 2019"}
+    ]},
+    {"title": "Sertifikalar", "type": "list", "items": [
+      "Genel Muhasebe Uygulamaları – Örnek Eğitim Merkezi (2021)",
+      "İleri Düzey Excel – Örnek Akademi (2020)"
+    ]},
+    {"title": "Diğer", "type": "kv", "items": [
+      ["Diller", "Türkçe (ana dil) · İngilizce (orta)"],
+      ["Referanslar", "Talep üzerine iletilir."]
+    ]}
+  ]
+}

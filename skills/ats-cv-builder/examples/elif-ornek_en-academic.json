@@ -1,0 +1,43 @@
+{
+  "lang": "en",
+  "file_name": "Elif_Ornek_Academic_CV_EN",
+  "doc_title": "Elif Örnek – Academic CV",
+  "name": "Elif Örnek",
+  "headline": "Academic Curriculum Vitae",
+  "contact": ["Istanbul, Türkiye", "+90 500 000 00 00", "elif.ornek@example.com", "linkedin.com/in/elif-ornek"],
+  "sections": [
+    {"title": "Profile", "type": "text",
+     "text": "Master's graduate (thesis track) in Business Administration; my thesis examined late payments between small firms in Türkiye. I have 6 years of experience in accounts receivable and financial reporting and want to continue with doctoral research on working capital and SME finance."},
+    {"title": "Research Interests", "type": "inline",
+     "items": ["Working capital management", "SME finance and trade credit", "Late payments and credit risk", "Accounting information systems"]},
+    {"title": "Education", "type": "entries", "items": [
+      {"title": "Master's Degree (thesis track), Business Administration", "org": "Anadolu Örnek University, Institute of Graduate Education", "date": "Sep 2021 – Jun 2024",
+       "notes": ["**Thesis:** Late payments between small and medium-sized firms in Türkiye (2024, in Turkish)",
+                 "Supervisor: Assoc. Prof. Dr. Example Advisor · hdl.handle.net/00000/0000",
+                 "GPA: 3.50 / 4.00"]},
+      {"title": "Bachelor's Degree, Business Administration", "org": "Anadolu Örnek University, Faculty of Economics and Administrative Sciences", "date": "Sep 2014 – Jun 2019"}
+    ]},
+    {"title": "Examinations", "type": "list", "items": [
+      "ALES (Turkish Graduate Education Entrance Exam): 80 (2023)",
+      "YDS (Foreign Language Exam, English): 75 (2023)"
+    ]},
+    {"title": "Research and Applied Projects", "type": "list", "items": [
+      "**Receivables ageing model** (2023) – Excel model that ranks about 900 customer accounts by overdue risk; used for weekly collection planning"
+    ]},
+    {"title": "Teaching Experience", "type": "list", "items": [
+      "**Örnek Eğitim Merkezi** – Volunteer Excel workshops for university students (2022 – present)"
+    ]},
+    {"title": "Professional Experience", "type": "entries", "items": [
+      {"title": "Accounting and Finance Specialist", "org": "Örnek Lojistik A.Ş., Istanbul", "date": "Mar 2022 – Present",
+       "bullets": ["Invoicing (about 700 invoices a month), collections and maturity tracking for about 900 customer accounts"]},
+      {"title": "Assistant Accounting Specialist", "org": "Kuzey Gıda San. ve Tic. Ltd. Şti., Istanbul", "date": "Jun 2019 – Feb 2022",
+       "bullets": ["Bookkeeping, bank reconciliations and VAT preparation"]}
+    ]},
+    {"title": "Skills", "type": "kv", "items": [
+      ["Quantitative tools", "Advanced Excel, SPSS, Google Sheets"],
+      ["Accounting software", "Luca, Netsis, Zirve"]
+    ]},
+    {"title": "Languages", "type": "text", "text": "Turkish (native) · English (YDS 75)"},
+    {"title": "References", "type": "text", "text": "Available on request."}
+  ]
+}
